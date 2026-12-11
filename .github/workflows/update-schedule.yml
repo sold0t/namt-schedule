@@ -1,0 +1,34 @@
+name: Update schedule
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install openpyxl
+        run: pip install openpyxl
+      - name: Download tables and rebuild schedule.json
+        run: python3 scripts/build_schedule.py --download
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/schedule.json
+          if git diff --cached --quiet; then
+            echo "Нет изменений"
+          else
+            git commit -m "data: update schedule"
+            git push
+          fi
