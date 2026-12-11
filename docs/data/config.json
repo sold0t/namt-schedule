@@ -1,0 +1,77 @@
+{
+ "zamena_csv": "https://docs.google.com/spreadsheets/d/1Jr9LrHa84ZL3IxZKu6nLb6imzrByC0j2_es9LgC8Yxk/export?format=csv&gid=0",
+ "zamena_sheet": "https://docs.google.com/spreadsheets/d/1Jr9LrHa84ZL3IxZKu6nLb6imzrByC0j2_es9LgC8Yxk",
+ "schedule_sheets": {
+  "1": "https://docs.google.com/spreadsheets/d/1iT-A7qLyH3QyIYbEF5m8-rxux6a2f8CXsgQfJZ7yFh0",
+  "2": "https://docs.google.com/spreadsheets/d/1aprZicg36a5o6VQcMFDqzZQDQP5uUZ1c3YDwIH8pr0w",
+  "3": "https://docs.google.com/spreadsheets/d/1LBaqskp1qWbyOkWHS1DKR91z7pGUmM6vJRLr_YUnomg",
+  "4": "https://docs.google.com/spreadsheets/d/1nAMipaYlKVYYse4MOmikChIftZe8Mvk1gi5VJrvABiQ"
+ },
+ "bells": {
+  "weekday": {
+   "0": [
+    "06:55",
+    "08:25"
+   ],
+   "1": [
+    "08:30",
+    "10:00"
+   ],
+   "2": [
+    "10:10",
+    "11:40"
+   ],
+   "3": [
+    "12:10",
+    "13:40"
+   ],
+   "4": [
+    "13:50",
+    "15:20"
+   ],
+   "5": [
+    "15:30",
+    "17:00"
+   ],
+   "6": [
+    "17:10",
+    "18:40"
+   ]
+  },
+  "sat": {
+   "0": [
+    "06:55",
+    "08:25"
+   ],
+   "1": [
+    "08:30",
+    "10:00"
+   ],
+   "2": [
+    "10:10",
+    "11:40"
+   ],
+   "3": [
+    "11:50",
+    "13:20"
+   ],
+   "4": [
+    "13:30",
+    "15:00"
+   ],
+   "5": [
+    "15:10",
+    "16:40"
+   ],
+   "6": [
+    "16:50",
+    "18:20"
+   ]
+  }
+ },
+ "week_anchor": {
+  "date": "2026-12-07",
+  "label": "под"
+ },
+ "_week_anchor_help": "Опорная неделя: любой день недели с известным типом (над/под). Недели чередуются строго по одной. Здесь: неделя с 7 декабря 2026 — «под чертой». Если из-за каникул/праздников чередование сдвинется — поменяй label или date. Если убрать (null), тип недели берётся из таблицы замен."
+}
