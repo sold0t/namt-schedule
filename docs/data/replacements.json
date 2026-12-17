@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T07:43:53Z",
+ "updated_at": "2026-12-17T08:31:36Z",
  "days": [
   {
    "date": "2026-09-08",
@@ -792,12 +792,27 @@
      "group": "23-8",
      "pair": "",
      "who_replaces": "с 4 на 1",
-     "who_replaced": "",
+     "who_replaced": "Адамова Е.А.",
      "note": "",
      "room": "",
      "raw": [
       "23-8",
-      "с 4 на 1"
+      "с 4 на 1",
+      "Адамова Е.А."
+     ]
+    },
+    {
+     "groups": [
+      "26-16"
+     ],
+     "group": "26-16",
+     "pair": "",
+     "who_replaces": "",
+     "who_replaced": "",
+     "note": "",
+     "room": "",
+     "raw": [
+      "26-16"
      ]
     }
    ]
